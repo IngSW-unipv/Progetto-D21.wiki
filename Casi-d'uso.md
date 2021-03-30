@@ -4,8 +4,8 @@ _Livello: Obiettivo giocatore_
 
 _Attore primario: giocatore_
 
-Stakeholders e interessi:
-I giocatori vogliono giocare la partita secondo le loro modalità
+_Stakeholders e interessi:_
+_I giocatori vogliono giocare la partita secondo le loro modalità_
 
 
 
