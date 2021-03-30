@@ -5,14 +5,14 @@ Livello: Obiettivo utente
 Attore primario: Utente
 
 
-Primo caso d’uso
+**Primo caso d’uso**
 
 Scenario principale di successo
 1)	L’utente inserisce il proprio nickname.
 2)	L’utente richiede l’inizio di un nuovo gioco scegliendo una modalità (scelta durata partita + scelta durata turno ), e ricerca il nome del giocatore avversario.
 3)	L’utente inizia il gioco nel momento in cui l’avversario accetta la richiesta di matching.
 
-Secondo caso d’uso
+**Secondo caso d’uso**
 
 Scenario principale di successo
 1)	L’utente inserisce il proprio nickname.
