@@ -1,7 +1,7 @@
 Portata: Applicazione (o sito) Forza 4 
+
 Livello: Obiettivo utente 
 Attore primario: Utente
-
 
 Primo caso d’uso
 Scenario principale di successo
