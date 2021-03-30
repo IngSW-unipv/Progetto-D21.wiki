@@ -10,7 +10,7 @@ Scenario principale di successo
 
 Secondo caso d’uso
 Scenario principale di successo
-1)      L'utente inserisce il proprio nickname.
+1)	L’utente inserisce il proprio nickname.
 2)	L’utente richiede l’inizio di un nuovo gioco scegliendo una modalità (scelta durata partita + scelta durata turno ), viene messo in coda per un avversario semi-casuale (entrambi in attesa, ranking, preferenze sulla partita).
 3)	L’utente inizia il gioco nel momento in cui l’avversario accetta la richiesta di matching.
 
