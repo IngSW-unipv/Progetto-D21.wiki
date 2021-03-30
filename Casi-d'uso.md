@@ -1,6 +1,6 @@
-_Portata: Applicazione (o sito) Forza 4 _
+_Portata: Applicazione (o sito) Forza 4_
 
-_Livello: Obiettivo utente _
+_Livello: Obiettivo utente_ 
 
 _Attore primario: Utente_
 
