@@ -1,2 +1,2 @@
 
-![](file:///C:/Users/greta/OneDrive/Desktop/uni's%20stuff/DiagrammadiClasse.jpg)
+![](![]https://drive.google.com/drive/folders/1aCiv5Kf84rvdZx34Y5DpmGkbzeqrZ8u2?usp=sharing)
