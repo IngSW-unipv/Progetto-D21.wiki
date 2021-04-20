@@ -1,2 +1,2 @@
 
-![screen](Progetto-D21/forza4_modellodominio.png)
+![screen](images/forza4_modellodominio.png)
