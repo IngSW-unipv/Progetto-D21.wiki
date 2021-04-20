@@ -1,1 +1,1 @@
-![](https://github.com/IngSW-unipv/Progetto-D21/blob/main/images/forza4_modellodominio.png)
+![Modello_Dominio](https://github.com/IngSW-unipv/Progetto-D21/blob/main/images/forza4_modellodominio%20(2).png)
