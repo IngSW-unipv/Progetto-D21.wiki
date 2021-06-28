@@ -9,7 +9,7 @@ _I giocatori vogliono giocare una partita divertente e che rispetti le loro aspe
 
 
 
-**First Use Case: match vs a specific player**
+### **First Use Case: match vs a specific player**
 
 *Main success scene*
 
@@ -26,7 +26,7 @@ _I giocatori vogliono giocare una partita divertente e che rispetti le loro aspe
 
 
 
-**Second Use Case: match vs a random player**
+### **Second Use Case: match vs a random player**
 
 *Main success scene*
 
