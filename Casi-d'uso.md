@@ -7,21 +7,17 @@ _Attore primario: giocatore_
 _Stakeholders e interessi:_
 _I giocatori vogliono giocare una partita divertente e che rispetti le loro aspettative_
 
+**First Use Case: match vs a specific player**
+*Main success scene*
+*The player inserts their nickname.
+*The player sends a request for a new match choosing the game mode (turn length) and looking for the opponent’s nickname (if the opponent is ready i.e has chosen the game mode).
+*The game starts as soon as the opponent accepts the matching request.
+*The game ends if a player wins, if timer runs out or if somebody quits the match.
 
+Second Use Case: match vs a random player
+Main success scene
+The player inserts their nickname.
+The player sends a request for a new match choosing the game mode (turn length) and joins the match with another semi-random player (with game mode).
+The game starts as soon as the opponent accepts the matching request.
+The game ends if a player wins, if timer runs out or if somebody quits the match.
 
-**Primo caso d’uso: Partita contro avversario specifico**
-
-Scenario principale di successo
-* 	Il giocatore inserisce il proprio nickname.
-* 	Il giocatore richiede l’inizio di un nuovo gioco scegliendo una modalità (scelta durata turno) e ricerca il nickname del giocatore avversario se quest'ultimo è pronto.
-* 	Il giocatore inizia il gioco nel momento in cui l’avversario accetta la richiesta di matching.
-* La partita termina se un giocatore vince, se scade il timer o se un giocatore abbandona il match
-
-
-**Secondo caso d’uso: Partita multiplayer a turni online**
-
-Scenario principale di successo
-* 	Il giocatore inserisce il proprio nickname.
-* Il giocatore richiede l’inizio di un nuovo game scegliendo una modalità (durata turno). Viene messo in coda per un avversario semi-casuale (con le stesse specifiche di gioco).
-* 	Il giocatore inizia il gioco nel momento in cui l’avversario accetta la richiesta di matching.
-* 	La partita termina se un giocatore vince, se scade il timer o se un giocatore abbandona il match.
