@@ -7,6 +7,8 @@ _Attore primario: giocatore_
 _Stakeholders e interessi:_
 _I giocatori vogliono giocare una partita divertente e che rispetti le loro aspettative_
 
+
+
 **First Use Case: match vs a specific player**
 
 *Main success scene*
@@ -18,6 +20,8 @@ _I giocatori vogliono giocare una partita divertente e che rispetti le loro aspe
 * The game starts as soon as the opponent accepts the matching request.
 
 * The game ends if a player wins, if timer runs out or if somebody quits the match.
+
+
 
 
 
