@@ -22,6 +22,6 @@ Scenario principale di successo
 
 Scenario principale di successo
 * 	Il giocatore inserisce il proprio nickname.
-* Il giocatore richiede l’inizio di un nuovo gioco scegliendo una modalità (scelta durata turno) e ricerca il nickname del giocatore avversario se quest'ultimo è pronto.
+* Il giocatore richiede l’inizio di un nuovo game scegliendo una modalità (durata turno). Viene messo in coda per un avversario semi-casuale (con le stesse specifiche di gioco).
 * 	Il giocatore inizia il gioco nel momento in cui l’avversario accetta la richiesta di matching.
 * 	La partita termina se un giocatore vince, se scade il timer o se un giocatore abbandona il match.
