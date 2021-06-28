@@ -8,6 +8,7 @@ _Stakeholders e interessi:_
 _I giocatori vogliono giocare una partita divertente e che rispetti le loro aspettative_
 
 **First Use Case: match vs a specific player**
+
 *Main success scene*
 
 * The player inserts their nickname.
