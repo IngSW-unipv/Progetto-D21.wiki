@@ -1,23 +1,23 @@
-## Requisiti Funzionali
--	Requisiti Utente:
-1.	Scelta del proprio nickname.
-2.	Scelta della modalità di gioco: veloce o lenta.
-3.	Possibilità di invitare un player di cui è noto il nickname.
-4.	Possibilità di entrare in una coda di gioco casuale.
-5.	Regolazione del volume.
-6.	Possibile scelta tra quattro tipologie di temi di gioco.
-7.	Il giocatore ha la facoltà di accettare o rifiutare la richiesta di invito effettuata nei suoi confronti da un altro giocatore.
+## Functional Requirements
+-	User Requirements:
+1.	Choice of your nickname.
+2.	Choice of game mode: fast or slow.
+3.      Possibility to invite a player whose nickname is known.
+4.      Possibility to enter a random game queue.
+5.      Volume adjustment.
+6.      Possible choice between four types of game themes.
+7.	The player has the right to accept or decline the invitation request made to him by another player.
 
 
--	Requisiti Sistema:
-1.	Il sistema possiede due tipologie di coda a seconda della modalità di gioco.
-2.	Il giocatore rimarrà nella coda fino a che non si verifica un match con un altro giocatore della stessa.
+-	System Requirements:
+1.	The system has two types of queues depending on the game mode.
+2.	The player will remain in the queue until a match occurs with another player in the queue.
 
-## Requisiti non funzionali
--	Requisiti del prodotto:
-1.	L’interfaccia utente è intuitiva per gli utenti di qualsiasi età e non necessita di preparazione del suo utilizzo.
-2.	Le uniche informazioni registrata temporaneamente nel sistema sono il nickname e l’indirizzo IP del giocatore.
-3.	I tempi di risposta sono pressoché immediati.
+## Non-functional requirements
+-	Product Requirements:
+1.	The user interface is intuitive for users of any age and it does not require preparation for its use.
+2.	The only information temporarily registered in the system are the player's nickname and IP address.
+3.	Response times are almost immediate.
 	
--	Requisiti organizzativi:
-1.	Linguaggio di programmazione usato: Java
+-	Organizational requirements:
+1.	Programming language used: Java
