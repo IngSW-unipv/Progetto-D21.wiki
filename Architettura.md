@@ -22,3 +22,16 @@ Questa classe viene aggiornata dal Logger e dalla classe LinkedHashMapListModel 
 
 ## MODEL
 ### Classe Listener
+Questa classe consiste in un thread che sta in ascolto sulla porta assegnata al server, quando una nuova connessione viene rilevata viene creato il socket associato e questo viene passato alla classe WorkerThread che si occuperà di gestire il nuovo client connesso. Questo meccanismo ci permette di gestire multiple connessioni contemporaneamente.
+
+### Classe WorkerThread
+Questa classe gestisce il singolo client connesso al server, è in grado di interpretare i messaggi che arrivano al server da parte del client ed agire di conseguenza ad esempio:
+* salva il nickname degli utenti
+* li aggiunge alla coda per il matchmaking
+* invia gli inviti ai giocatori richiesti
+
+### Classe Queue
+Questa classe memorizza i giocatori che si sono messi in coda per giocare e una volta che li ha abbinati secondo i parametri selezionati da essi istanzia nuove partite tramite la classe GameThread 
+
+### Classe GameThread
+Questa classe istanzia delle classi Game che sono le partite effettive. Il NetorkThread dei singoli giocatori farà riferimento ad un GameThread comune tra le coppie per "comunicare" con la partita in corso
