@@ -1,10 +1,10 @@
-**All’interno del progetto sono stati effettuati vari controlli sulla funzionalità di base del gioco, facendo uso di JUnit 5.**
+**All’interno del progetto sono stati effettuati vari controlli sulla funzionalità di base del gioco, facendo uso di JUnit 4.**
 
 Di seguito i controlli effettuati.
 
-Controlli sulla coda di attesa dei giocatori:
--	getQueueLIst()
--	addPlayerToQueue()
+Controlli sulla coda dei giocatori:
+-	getServerMemory()
+-	addPlayer()
 -	removePlayer() 
 
 Controlli sugli algoritmi di controllo della vittoria:
