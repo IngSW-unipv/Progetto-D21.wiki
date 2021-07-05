@@ -21,7 +21,7 @@ La classe GUIForm si occupa di mostrare i dati relativi a ciò che sta accadendo
 Questa classe viene aggiornata dal Logger e dalla classe LinkedHashMapListModel (che implementa JList e contiene una HashMap per memorizzare i giocatori).
 
 ## MODEL
-### Classe Listener
+### Classe ListenerThread
 Questa classe consiste in un thread che sta in ascolto sulla porta assegnata al server, quando una nuova connessione viene rilevata viene creato il socket associato e questo viene passato alla classe WorkerThread che si occuperà di gestire il nuovo client connesso. Questo meccanismo ci permette di gestire multiple connessioni contemporaneamente.
 
 ### Classe WorkerThread
