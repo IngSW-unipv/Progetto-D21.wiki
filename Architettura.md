@@ -12,13 +12,13 @@ In particolare, in questo caso, si basa sul modello di tipo thin-client (il serv
 _L'architettura in questione è del tipo MVC._
 
 ## VIEW
-La classe GUIForm si occupa di mostrare i dati relativi a ciò che sta accadendo sul server. Possiede diversi campi:
+La classe GUIForm si occupa di mostrare i dati relativi a ciò che sta accadendo sul server. Possiede tre diversi campi:
 * giocatori connessi e il loro stato (online, in partita, in coda);
 * giocatori in coda (con i parametri della partita selezionati);
 * messaggi di logging;
 
 ## CONTROL
-Questa classe viene aggiornata dal Logger e dalla classe LinkedHashMapListModel (che implementa JList e contiene una HashMap per memorizzare i giocatori).
+Questa sezione consiste in un Logger e dalla classe LinkedHashMapListModel (che implementa JList e contiene una HashMap per memorizzare i giocatori) che vanno a legare la GUI e le informazioni contenute nel server;
 
 ## MODEL
 ### Classe ListenerThread
