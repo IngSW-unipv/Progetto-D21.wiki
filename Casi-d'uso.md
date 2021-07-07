@@ -17,7 +17,7 @@ _I giocatori vogliono giocare una partita divertente e che rispetti le loro aspe
 
 * The player sends a request for a new match choosing the game mode (turn length) and looking for the opponent’s nickname (if the opponent is ready i.e has chosen the game mode).
 
-* The game starts as soon as the players are matched.
+* The game starts as soon as the opponent accepts the matching request.
 
 * The game ends if a player wins, if timer runs out or if somebody quits the match.
 
@@ -34,7 +34,7 @@ _I giocatori vogliono giocare una partita divertente e che rispetti le loro aspe
 
 * The player sends a request for a new match choosing the game mode (turn length) and joins the match with another semi-random player (with game mode).
 
-* The game starts as soon as the opponent accepts the matching request.
+* The game starts as soon as the players are matched.
 
 * The game ends if a player wins, if timer runs out or if somebody quits the match.
 
