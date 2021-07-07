@@ -1,4 +1,4 @@
-_Portata: Applicazione (o sito) Forza 4_
+_Portata: Applicazione Forza 4_
 
 _Livello: Obiettivo giocatore_ 
 
