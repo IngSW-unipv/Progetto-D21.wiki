@@ -21,3 +21,8 @@
 	
 -	Organizational requirements:
 1.  Programming language used: Java
+
+## Domain requirements
+1. Two and only two players are required to start a game.
+2. A player could join only one game simultaneously.
+3. A player can insert only one token in the grid at a time, alternating with the insertion of the opponent's token.
